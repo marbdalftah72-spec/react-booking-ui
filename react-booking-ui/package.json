@@ -1,0 +1,32 @@
+{
+  "name": "booking-ui-components",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Original reusable booking UI components built with React by Ammar.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "example": "node examples/logic-demo.mjs"
+  },
+  "dependencies": {
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "react",
+    "booking",
+    "appointment",
+    "ui-components",
+    "vite"
+  ]
+}

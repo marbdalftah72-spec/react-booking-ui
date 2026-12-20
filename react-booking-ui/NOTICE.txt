@@ -1,0 +1,9 @@
+Booking UI Components — original application code by Ammar.
+
+This project uses React, licensed under the MIT License.
+Source: https://github.com/react/react
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+No React source code is copied into this project; React is used as a
+library dependency (see package.json). Vite and @vitejs/plugin-react,
+used only as build tooling, are also MIT-licensed.
