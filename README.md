@@ -224,3 +224,14 @@ React: https://github.com/react/react — see `NOTICE.txt`.
 Vite and @vitejs/plugin-react (build tooling only) are also MIT-licensed.
 
 This project's own code is released under the MIT License — see `LICENSE`.
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![React Booking UI cover](https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=160&section=header&text=React%20Booking%20UI&fontSize=38&fontColor=ffffff&animation=fadeIn)
+
+![React Booking UI repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=react-booking-ui&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
