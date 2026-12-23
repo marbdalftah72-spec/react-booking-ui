@@ -15,7 +15,7 @@ validation — are unit-tested with Node's built-in test runner, no extra
 dependencies. React only renders state and forwards clicks.
 
 Built by **Ammar Studio** — AI engineering student, Egypt.
-[LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) ·
+[LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) ·
 [GitHub](https://github.com/marbdalftah72-spec)
 
 Original application code by Ammar. No upstream code was copied; React is
@@ -234,4 +234,4 @@ This project's own code is released under the MIT License — see `LICENSE`.
 
 ![React Booking UI repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=react-booking-ui&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
